@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>AI Dweep | AI creative and digital studio</title>
+<meta name="claude:search" content="Portfolio website for AI Dweep, an AI creative and digital studio. Visitors browse services, filter previous works by category, and send an enquiry on WhatsApp. Bright island-sunset design.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="#top"><img src="logo.png" alt=""><b><i>AI</i>DWEEP</b></a>
+  <nav><span id="pill"></span><a href="#about">About</a><a href="#services">Services</a><a href="#works">Previous works</a></nav>
+  <a class="btn" href="#contact">Contact us</a>
+</header>
+
+<section id="top" class="hero">
+  <div class="scene"><span class="sun"></span><img src="logo.png" alt="AI Dweep island logo"></div>
+  <h1>Studio-grade visuals, videos and digital solutions, powered 100% by AI.</h1>
+  <p>No cameras, no studio rentals, no production delays. We help brands, educators and creators stand out with cinematic AI videos, designs, websites and smart business automation.</p>
+  <div class="row"><a class="btn" href="#works">View our works</a><a class="btn ghost" href="https://wa.me/919995876116" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
+  <svg class="sea" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path fill="#19b5fe" d="M0 50C240 0 480 100 720 60S1200 0 1440 50V120H0Z"/><path fill="#0b4ee8" d="M0 80C300 130 500 30 800 80s480 20 640-10v50H0Z"/><path fill="#081c4c" d="M0 105c360-40 700 30 1000 0s360-10 440 0v15H0Z"/></svg>
+</section>
+
+<section id="about" class="deep">
+  <h2>Who we are</h2>
+  <p class="lead">AI Dweep is a next-generation AI creative and digital studio bridging imagination and execution. Traditional production demands heavy budgets, large teams and weeks of turnaround. We use AI to craft cinema-grade ads, educational animations, social media visuals, modern websites and automated workflows: faster, smarter and built for real-world impact.</p>
+</section>
+
+<section id="services">
+  <h2>What we create</h2>
+  <div id="serviceList" class="services"></div>
+</section>
+
+<section id="works" class="deep">
+  <h2>Previous works</h2>
+  <div id="tabs" class="tabs"></div>
+  <div id="gallery" class="gallery"></div>
+  <a id="folder" class="btn" target="_blank" rel="noopener">Open full folder in Google Drive ↗</a>
+</section>
+
+<section id="process">
+  <h2>How we work</h2>
+  <ol>
+    <li><h3>Share your idea</h3>Tell us what you envision.</li>
+    <li><h3>Concept and script</h3>We develop the concept and script.</li>
+    <li><h3>Voice and narration</h3>We create an AI or human voice-over.</li>
+    <li><h3>Visual generation</h3>We create AI clips, images and visuals.</li>
+    <li><h3>Editing and production</h3>We combine visuals, narration and sound.</li>
+    <li><h3>Final delivery</h3>Your creation, ready to publish.</li>
+  </ol>
+</section>
+
+<section id="contact" class="deep contact">
+  <div>
+    <h2>Tell us your idea</h2>
+    <p><a href="tel:+919995876116">+91 99958 76116</a><br><a href="tel:+919207791024">+91 92077 91024</a><br><a href="mailto:aidweep33@gmail.com">aidweep33@gmail.com</a></p>
+    <p class="row"><a class="soc" style="--b:#128c4a" href="https://wa.me/919995876116" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 21l1.500-5A9 9 0 1 1 8 19.500Z"/><path d="M8.500 7.500h1.700l1 2.500-1 1q1.300 2.500 3.800 3.800l1-1 2.500 1v1.500q-1 1.500-3 1c-3.500-1-6-3.500-7-7q0-2 1-2.800Z"/></svg>WhatsApp</a><a class="soc" style="--b:#c9246b" href="https://www.instagram.com/ai_dweep/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6"/></g></svg>Instagram</a><a class="soc" style="--b:#1464d8" href="https://www.facebook.com/share/1EPU3g4eQZ/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8V6.500c0-.8.3-1.3 1.400-1.3H17V2h-2.700C11.500 2 10 3.700 10 6.200V8H7.500v3.500H10V22h4V11.500h2.700L17.200 8Z"/></svg>Facebook</a><a class="soc" style="--b:#d91e18" href="https://youtube.com/@ai-dweep-33?si=jyCuMsKU4AziRGjd" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M2 8q0-3 3-3h14q3 0 3 3v8q0 3-3 3H5q-3 0-3-3ZM10 9v6l5-3Z"/></svg>YouTube</a></p>
+  </div>
+  <form id="form">
+    <label>Name<input name="n" required></label>
+    <label>Service<select name="s" id="select"></select></label>
+    <label>Phone / WhatsApp<input name="p" type="tel" required></label>
+    <button class="btn">Send on WhatsApp</button>
+  </form>
+</section>
+<a class="float" href="https://wa.me/919995876116" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 21l1.500-5A9 9 0 1 1 8 19.500Z"/><path d="M8.500 7.500h1.700l1 2.500-1 1q1.300 2.500 3.800 3.800l1-1 2.500 1v1.500q-1 1.500-3 1c-3.500-1-6-3.500-7-7q0-2 1-2.800Z"/></svg></a>
+<dialog id="popup"><button class="btn" id="close">Close</button><h3 id="ptitle"></h3><div id="pbody"></div></dialog>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
